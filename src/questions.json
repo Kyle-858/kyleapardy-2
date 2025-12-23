@@ -1,0 +1,39 @@
+{
+  "Science & History": [
+    { "id": "sh-100", "value": 100, "question": "Which planet is also referred to as the red planet?", "answer": "Mars", "used": false },
+    { "id": "sh-200", "value": 200, "question": "In forestry, a tree with a detached limb, which could fall unexpectedly, is referred to as a ____.", "answer": "Widowmaker", "used": false },
+    { "id": "sh-300", "value": 300, "question": "The candy cane, originally designed to resemble the shepard's staff, originated from which country?", "answer": "Germany", "used": false },
+    { "id": "sh-400", "value": 400, "question": "What is Sheldon J. Cooper's favorite number in the hit series: The Big Bang Theory?", "answer": "73", "used": false },
+    { "id": "sh-500", "value": 500, "question": "What event in the year 1066 changed English history with William the Conquerer taking the throne?... A) The Battle of Gaugemela... B) The Battle of Blackwater... C) The Battle of Alesia... D) The Battle of Hastings...", "answer": "D) The Battle of Hastings", "used": false }
+  ],
+  "80's Classics": [
+    { "id": "sh-100", "value": 100, "question": "In the year 1984 this company coined the phrase 'Where's the beef?', which became a legendary part of pop culture instantly:", "answer": "Wendy's", "used": false },
+    { "id": "sh-200", "value": 200, "question": "In the time travel comedy classic, HotTub Time Machine, Craig Robinson's character performs this unreleased song to an adoring crowd:", "answer": "Let's Get It Started - Black Eyed Peas", "used": false },
+    { "id": "sh-300", "value": 300, "question": "This 1980's pop star famously performed at Live Aid in 1985 and had hits like Girls Just Wanna Have Fun", "answer": "Cyndi Lauper", "used": false },
+    { "id": "sh-400", "value": 400, "question": "Each team takes turns naming a song by Michael Jackson, last team standing wins the point.", "answer": "Billie Jean; Beat It; Smooth Criminal; Thriller; The Way You Make Me Feel; Don't Stop 'Til You Get Enough; Etc.", "used": false },
+    { "id": "sh-500", "value": 500, "question": "In this 1982 arcade game, knights battle while riding flying birds:", "answer": "Joust", "used": false }
+  ],
+  "Modern Media": [
+    { "id": "sh-100", "value": 100, "question": "In the 1989 classic: National Lampoon's Christmas Vacation, the SWAT team raids the family's home to the tune of what holiday classic?", "answer": "Santa Claus Is Comin' To Town", "used": false },
+    { "id": "sh-200", "value": 200, "question": "This toy, created by Hong Kong artist: Kasing Lung, is easily recognizeable for its soft fur, devilish smile, and pointy ears:", "answer": "Labubu", "used": false },
+    { "id": "sh-300", "value": 300, "question": "What is Leonard and Sheldon's apartment number in the hit series: The Big Bang Theory?", "answer": "4A", "used": false },
+    { "id": "sh-400", "value": 400, "question": "In the hit series, The Big Bang Theory, Sheldon Cooper grew up in what city in the Lone Star State?", "answer": "Galveston, TX", "used": false },
+    { "id": "sh-500", "value": 500, "question": "What is Penny's last name in the hit series, The Big Bang Theory?", "answer": "Teller", "used": false }
+  ],
+  "Brain Rot": [
+    { "id": "sh-100", "value": 100, "question": "This viral meme phrase, often used with wild energy on TikTok, was named Dictionary.com's word of the year:", "answer": "6-7", "used": false },
+    { "id": "sh-200", "value": 200, "question": "The 2025 internet trend featuring absurd AI-generated animal-object hybrids with pseudo Italian gibberish names such as Bombardiro Crocadilo, or Lirili Larila, is known as what type of brain rot?", "answer": "Italian Brain Rot", "used": false },
+    { "id": "sh-300", "value": 300, "question": "In 2025 Heinz officially launched this brainrot inspired condiment:", "answer": "MUSTAAAAARD", "used": false },
+    { "id": "sh-400", "value": 400, "question": "Some internet observers said this 2025 trend of chaotic meme culture reached such a peak that users pushed for this at the start of 2026 - essentially a reboot of memes:", "answer": "The Great Meme Reset", "used": false },
+    { "id": "sh-500", "value": 500, "question": "This actor, annoyed by internet users' constant 'meming' of his famous scenes, told his followers to: 'get a life.'", "answer": "Christian Bale", "used": false }
+  ],
+  "Misc.": [
+    { "id": "sh-100", "value": 100, "question": "This element is abbreviated 'I'", "answer": "Iodine", "used": false },
+    { "id": "sh-200", "value": 200, "question": "The Great Barrier Reef is off the coast of what country?", "answer": "Australia", "used": false },
+    { "id": "sh-300", "value": 300, "question": "This Mexico-born sister trio, featured on Metallica's star-studded 'blacklist' compliation, was chosen to be the face of Pepsi Black in Mexico", "answer": "The Warning", "used": false },
+    { "id": "sh-400", "value": 400, "question": "What name does Joey give his stuffed penguin in the hit series: Friends?", "answer": "Hugsy", "used": false },
+    { "id": "sh-500", "value": 500, "question": "What is the phonetic pronunciation for the letter 'N'?", "answer": "November", "used": false }
+  ]
+}
+
+
